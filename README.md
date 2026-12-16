@@ -46,6 +46,7 @@ Download directly from `sample_data/`:
 | Edition | Coverage | Formats | Download |
 |---|---|---|---|
 | **v1.0 Core Pack (Instant Download)** | 448 Shenzhen Main Board + 25 Flagship Leaders (**1,316 reports**, 33,000+ rows) | 7-Sheet Excel + Parquet + JSONL | **[Buy on Gumroad ($29)](https://8527262910673.gumroad.com/l/cn-ashare-footnotes-v1)** |
+| **China (CNY · 面包多)** | ¥99 | [微信/支付宝直购 · Buy in CNY](https://mbd.pub/o/bread/YZaXmpxpbQ==) |
 | **v2.0 Full A-Share Vault** | Full **5,000+ A-Share Companies** (2023?2025, ~15,000 reports) | Excel + Parquet + SQLite + JSONL | *Pipeline Running ? Coming Soon* |
 
 > **Disclaimer**: All records are structured from publicly disclosed corporate annual reports (CNINFO) for financial research, quantitative modeling, and educational purposes only. Not investment advice.
